@@ -1,0 +1,58 @@
+  {
+    "flutter": {
+      "platforms": {
+        "android": {
+          "default": {
+            "projectId": "bontocdb",
+            "appId": "1:656988681929:android:78fdde6d4af2e78d30bf18",
+            "fileOutput": "android/app/google-services.json"
+          }
+        },
+        "ios": {
+          "default": {
+            "projectId": "bontocdb",
+            "appId": "1:656988681929:ios:9c8503e5526eb66f30bf18",
+            "uploadDebugSymbols": false,
+            "fileOutput": "ios/Runner/GoogleService-Info.plist"
+          }
+        },
+        "macos": {
+          "default": {
+            "projectId": "bontocdb",
+            "appId": "1:656988681929:ios:9c8503e5526eb66f30bf18",
+            "uploadDebugSymbols": false,
+            "fileOutput": "macos/Runner/GoogleService-Info.plist"
+          }
+        },
+        "dart": {
+          "lib/firebase_options.dart": {
+            "projectId": "bontocdb",
+            "configurations": {
+              "android": "1:656988681929:android:78fdde6d4af2e78d30bf18",
+              "ios": "1:656988681929:ios:9c8503e5526eb66f30bf18",
+              "macos": "1:656988681929:ios:9c8503e5526eb66f30bf18",
+              "web": "1:656988681929:web:6c05d727e0358f6430bf18",
+              "windows": "1:656988681929:web:24da2aa3b8fa627d30bf18"
+            }
+          }
+        }
+      }
+    },
+    "storage": {
+      "rules": "storage.rules"
+    },
+    "hosting": {
+    "public": "build/web", 
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+  }

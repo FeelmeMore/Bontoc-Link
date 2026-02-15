@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "656988681929",
+    "project_id": "bontocdb",
+    "storage_bucket": "bontocdb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:656988681929:android:78fdde6d4af2e78d30bf18",
+        "android_client_info": {
+          "package_name": "com.example.bontoc_link"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtp7v7ELE6KEbPPdS2U9tWonBOD4GzjRI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

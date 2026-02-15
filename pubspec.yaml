@@ -1,0 +1,57 @@
+name: bondoc_link_house_and_venue
+description: "A comprehensive property rental platform for booking boarding houses, apartments, and venues in Bontoc"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+  google_fonts: ^6.0.0
+  shared_preferences: ^2.0.15
+  uuid: ^4.5.1
+  url_launcher: ^6.1.7
+  file_picker: ^6.1.5
+  http: ^1.1.0
+  fluttertoast: ^8.2.1
+  firebase_core: ^4.1.0
+  firebase_auth: ^6.0.2
+  cloud_firestore: ^6.0.1
+  firebase_storage: ^13.0.1
+  latlong2: ^0.9.1
+  geolocator: ^13.0.3
+  geolocator_android: ^4.6.1
+  flutter_map: ^8.2.1
+  cached_network_image: ^3.3.1
+  image_picker: ^1.0.7
+  google_maps_flutter: ^2.6.0
+  geocoding: ^2.2.0
+  fl_chart: ^0.63.0
+  google_ml_kit: ^0.10.0
+  cloud_functions: ^6.0.3
+  firebase_messaging: ^16.0.3
+  flutter_pdfview: ^1.2.1
+  path_provider: ^2.0.15
+  open_filex: ^4.0.0
+  flutter_screenutil: ^5.9.0
+  
+
+  
+  
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/icon/
+    - assets/icon/maligcong01-1.jpg
+
